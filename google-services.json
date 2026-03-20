@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "719559012964",
+    "project_id": "noti-bc2c8",
+    "storage_bucket": "noti-bc2c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719559012964:android:c0c88a39d06632150ce571",
+        "android_client_info": {
+          "package_name": "com.athali.DriverReup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBM0KCXJ8nnGWbKpwZwxQMKGNiWpOLBvuw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
